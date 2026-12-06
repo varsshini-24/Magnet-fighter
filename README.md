@@ -46,3 +46,4 @@ node tests/smoke-test.js
 These are retrospective phase records for functionality already present in the game code. Each commit records one phase; they do not represent a reconstruction of the original implementation chronology.
 
 - Phase 01: Creating the Canvas game shell and state loop
+- Phase 02: Adding player movement and mouse aiming
