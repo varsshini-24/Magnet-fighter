@@ -47,3 +47,4 @@ These are retrospective phase records for functionality already present in the g
 
 - Phase 01: Creating the Canvas game shell and state loop
 - Phase 02: Adding player movement and mouse aiming
+- Phase 03: Visualizing magnetic polarity and range
