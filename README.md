@@ -58,3 +58,4 @@ These are retrospective phase records for functionality already present in the g
 - Phase 11: Adding the shock-palm melee attack
 - Phase 12: Creating the base enemy behavior
 - Phase 13: Adding Scrap Drone enemies
+- Phase 14: Calculating kinetic impact damage
