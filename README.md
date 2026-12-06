@@ -56,3 +56,4 @@ These are retrospective phase records for functionality already present in the g
 - Phase 09: Implementing object collision physics
 - Phase 10: Rendering magnetic tethers and field rings
 - Phase 11: Adding the shock-palm melee attack
+- Phase 12: Creating the base enemy behavior
