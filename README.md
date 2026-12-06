@@ -70,3 +70,4 @@ These are retrospective phase records for functionality already present in the g
 - Phase 23: Adding projectile deflection
 - Phase 24: Adding Railgun Sniper enemies
 - Phase 25: Adding combo multipliers and style ranks
+- Phase 26: Adding Charged EMP Batteries
