@@ -77,3 +77,4 @@ These are retrospective phase records for functionality already present in the g
 - Phase 30: Building JSON-driven levels and wave spawning
 - Phase 31: Creating Level 1: Scrapyard Foundry
 - Phase 32: Creating Level 2: The Smelting Floor
+- Phase 33: Creating Level 3: Security Checkpoint
