@@ -63,3 +63,4 @@ These are retrospective phase records for functionality already present in the g
 - Phase 16: Adding Tesla Coil hazards
 - Phase 17: Adding crusher and spike hazards
 - Phase 18: Adding explosive magnetic barrels
+- Phase 19: Adding magnetic energy management
