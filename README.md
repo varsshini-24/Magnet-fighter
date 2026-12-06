@@ -75,3 +75,4 @@ These are retrospective phase records for functionality already present in the g
 - Phase 28: Adding between-wave player upgrades
 - Phase 29: Synthesizing game audio with Web Audio
 - Phase 30: Building JSON-driven levels and wave spawning
+- Phase 31: Creating Level 1: Scrapyard Foundry
