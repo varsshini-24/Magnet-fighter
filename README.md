@@ -68,3 +68,4 @@ These are retrospective phase records for functionality already present in the g
 - Phase 21: Adding magnetic-immune Stone Golems
 - Phase 22: Implementing the polarity pulse wave
 - Phase 23: Adding projectile deflection
+- Phase 24: Adding Railgun Sniper enemies
