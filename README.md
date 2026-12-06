@@ -88,3 +88,4 @@ These are retrospective phase records for functionality already present in the g
 - Phase 41: Adding boss bars and telegraphed attacks
 - Phase 42: Adding level selection and score tracking
 - Phase 43: Persisting campaign progress and upgrades
+- Phase 44: Adding the Level 1 interactive tutorial
