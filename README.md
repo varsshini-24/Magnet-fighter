@@ -87,3 +87,4 @@ These are retrospective phase records for functionality already present in the g
 - Phase 40: Creating Level 10: Polarity Sovereign boss fight
 - Phase 41: Adding boss bars and telegraphed attacks
 - Phase 42: Adding level selection and score tracking
+- Phase 43: Persisting campaign progress and upgrades
