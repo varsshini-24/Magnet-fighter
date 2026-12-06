@@ -40,5 +40,3 @@ Run the smoke test with:
 ```sh
 node tests/smoke-test.js
 ```
-
-The Git history contains one `Phase NN` commit for each of the 50 requested development phases.
