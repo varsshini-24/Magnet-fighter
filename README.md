@@ -51,3 +51,4 @@ These are retrospective phase records for functionality already present in the g
 - Phase 04: Building reusable physics objects
 - Phase 05: Implementing magnetic pull
 - Phase 06: Adding orbit capture
+- Phase 07: Launching captured objects
