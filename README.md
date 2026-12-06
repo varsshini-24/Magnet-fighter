@@ -40,3 +40,9 @@ Run the smoke test with:
 ```sh
 node tests/smoke-test.js
 ```
+
+## Implementation phase commits
+
+These are retrospective phase records for functionality already present in the game code. Each commit records one phase; they do not represent a reconstruction of the original implementation chronology.
+
+- Phase 01: Creating the Canvas game shell and state loop
