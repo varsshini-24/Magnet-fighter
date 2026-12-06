@@ -84,3 +84,4 @@ These are retrospective phase records for functionality already present in the g
 - Phase 37: Creating Level 7: Stone Quarry Outpost
 - Phase 38: Creating Level 8: Jammer Relay Tower
 - Phase 39: Creating Level 9: Reactor Core Gauntlet
+- Phase 40: Creating Level 10: Polarity Sovereign boss fight
