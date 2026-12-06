@@ -53,3 +53,4 @@ These are retrospective phase records for functionality already present in the g
 - Phase 06: Adding orbit capture
 - Phase 07: Launching captured objects
 - Phase 08: Adding heavy-anchor grapple movement
+- Phase 09: Implementing object collision physics
