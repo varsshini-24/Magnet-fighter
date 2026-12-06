@@ -82,3 +82,4 @@ These are retrospective phase records for functionality already present in the g
 - Phase 35: Creating Level 5: Scrap Colossus boss fight
 - Phase 36: Creating Level 6: Mag-Lev Freight Train
 - Phase 37: Creating Level 7: Stone Quarry Outpost
+- Phase 38: Creating Level 8: Jammer Relay Tower
