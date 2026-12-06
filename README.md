@@ -80,3 +80,4 @@ These are retrospective phase records for functionality already present in the g
 - Phase 33: Creating Level 3: Security Checkpoint
 - Phase 34: Creating Level 4: High-Voltage Substation
 - Phase 35: Creating Level 5: Scrap Colossus boss fight
+- Phase 36: Creating Level 6: Mag-Lev Freight Train
