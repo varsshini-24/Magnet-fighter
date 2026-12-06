@@ -90,3 +90,4 @@ These are retrospective phase records for functionality already present in the g
 - Phase 43: Persisting campaign progress and upgrades
 - Phase 44: Adding the Level 1 interactive tutorial
 - Phase 45: Balancing difficulty across the campaign
+- Phase 46: Building the industrial combat HUD
