@@ -72,3 +72,4 @@ These are retrospective phase records for functionality already present in the g
 - Phase 25: Adding combo multipliers and style ranks
 - Phase 26: Adding Charged EMP Batteries
 - Phase 27: Adding Polarity Leech jammers
+- Phase 28: Adding between-wave player upgrades
